@@ -1,0 +1,3 @@
+# app-ads.txt of Full Toss Studio (Boundary Blitz)
+# When the AdMob publisher ID is there: put it in place of the zeros and take away the "# " in front of the last line.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
